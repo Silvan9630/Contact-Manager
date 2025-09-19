@@ -1,0 +1,18 @@
+Name: Silvan Weber
+
+Was funktioniert:
+- Mitarbeiter können erfasst, geändert und gelöscht werden
+- Aktivieren/Deaktivieren von Mitarbeitern (Austrittsdatum)
+- Suche nach Vorname, Nachname, Geburtsdatum
+- Mitarbeitendenummer wird automatisch vergeben
+- Automatisches Speichern und Laden der Daten
+- Benutzeroberfläche mit Windows Forms umgesetzt
+
+Was nicht funktioniert:
+- Kundenverwaltung nicht implementiert (Einzelarbeit)
+- Keine erweiterten Zusatzfunktionen wie CSV-Import oder Dashboard
+
+Zusatzinfos:
+Beim ersten Start erscheint ein Setup (Welcome).
+Dort kann ein eigener Benutzername und Passwort frei gewählt werden.
+Danach meldet man sich mit diesen Zugangsdaten an.
